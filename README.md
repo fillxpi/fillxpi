@@ -1,12 +1,12 @@
-<h1 align="center">Transformando ideias em aplicações completas</h1>
+<h1 align="center">Turning ideas into complete applications</h1>
 
 <p align="center">
-  Estudante de <b>Análise e Desenvolvimento de Sistemas</b> no IFSC, em transição de carreira para tecnologia.<br>
-  Gosto de construir aplicações de ponta a ponta, do banco de dados à interface, com atenção a segurança e boas práticas.
+  <b>Systems Analysis &amp; Development</b> student at IFSC, transitioning into a career in tech.<br>
+  I enjoy building applications end to end, from the database to the interface, with a focus on security and best practices.
 </p>
 
 <p align="center">
-  📍 Florianópolis, SC &nbsp;·&nbsp; 🌎 Português, inglês e espanhol fluentes
+  📍 Florianópolis, Brazil &nbsp;·&nbsp; 🌎 Fluent in Portuguese, English and Spanish
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 
 ---
 
-## 🛠️ Tecnologias
+## 🛠️ Tech Stack
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
@@ -31,11 +31,11 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
 
-## 🚀 Projetos em destaque
+## 🚀 Featured Projects
 
-- **[AppDiario](https://github.com/fillxpi/AppDiario)**: diário pessoal mobile, offline, com criptografia AES-256-GCM e bloqueio biométrico (React Native + Expo).
-- **[ProjetoJuizoFinal](https://github.com/fillxpi/ProjetoJuizoFinal)**: robô de batalha para Robocode em Java, desenvolvido em equipe.
+- **[AppDiario](https://github.com/fillxpi/AppDiario)**: offline personal journal mobile app with AES-256-GCM encryption and biometric lock (React Native + Expo).
+- **[ProjetoJuizoFinal](https://github.com/fillxpi/ProjetoJuizoFinal)**: Robocode battle robot written in Java, built as a team.
 
-## 📚 Estudando agora
+## 📚 Currently Learning
 
-Segurança da Informação (Senac) · Node.js (IFRS) · Azure Fundamentals
+Information Security (Senac) · Node.js (IFRS) · Azure Fundamentals
