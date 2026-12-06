@@ -36,6 +36,10 @@
 - **[AppDiario](https://github.com/fillxpi/AppDiario)**: offline personal journal mobile app with AES-256-GCM encryption and biometric lock (React Native + Expo).
 - **[ProjetoJuizoFinal](https://github.com/fillxpi/ProjetoJuizoFinal)**: Robocode battle robot written in Java, built as a team.
 
-## 📚 Currently Learning
+## 🎯 Areas of Interest
 
-Information Security (Senac) · Node.js (IFRS) · Azure Fundamentals
+- Full-stack web development
+- Mobile development
+- Information security
+- Databases
+- Cloud computing
